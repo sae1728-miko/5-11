@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 class Student {
     private $name;
     private $studentId;
@@ -77,7 +77,7 @@ $grade2 = new Grade($student2, $course1, "B");
 $grade3 = new Grade($student2, $course2, "A");
 
 echo "【成績一覧】\n";
-$grades = [$grades1, $grade2, $grade3];
+$grades = [$grade1, $grade2, $grade3];
 foreach ($grades as $g) {
     echo $g->getStudent()->getName() . "(" . $g->getStudent()->getStudentId() . ") - " . $g->getCourse()->getName() . " : " . $g->getGrade() . "\n"; 
 }
